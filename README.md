@@ -1,2 +1,0 @@
-# Barbearia-Avelar
-• Barbearia Avelar
